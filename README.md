@@ -1,108 +1,99 @@
-📱 QR Code Generator (Python)
+# 📱 QR Code Generator (UI App)
 
-A simple and efficient Python program to generate QR codes from user-provided text or links.
-This project is beginner-friendly and useful for learning how QR codes work in real-world applications.
+A **modern QR Code Generator application** with a clean, professional UI and smooth animations. This project started as a simple terminal-based script and evolved into a **fully interactive UI app**, focusing on usability, design, and real-world application standards.
 
-🚀 Features
+---
 
-Generate QR codes instantly
+## ✨ Features
 
-Accepts:
+* 🔗 Generate QR codes instantly from any text or URL
+* 🎨 Clean and professional user interface
+* 🎥 Smooth animations and transitions
+* ⚡ Fast and lightweight
+* 🧠 Beginner-friendly and easy to use
+* 💻 Built with modern frontend tools
 
-Text
+---
 
-URLs
+## 🛠️ Tech Stack
 
-Any string data
+* **Vite** – Fast build tool
+* **React** – UI framework
+* **Tailwind CSS** – Styling
+* **Framer Motion** – Animations & transitions
+* **QR Code Library** – QR generation logic
 
-Saves QR code as an image file
+---
 
-Easy to customize size and colors
+## 🚀 Getting Started
 
-Lightweight and fast
+Follow these steps to run the project locally:
 
-🛠️ Technologies Used
+### 1️⃣ Clone the repository
 
-Python 3
+```bash
+git clone https://github.com/Sriharipriya897/QR-CODE-GENERATOR.git
+```
 
-Libraries:
+### 2️⃣ Navigate into the project folder
 
-qrcode
-
-Pillow (for image handling)
-
-📂 Project Structure
-QR-CODE-GENERATOR/
-│
-├── qr_code_generator.py
-└── README.md
-
-📦 Installation
-
-Install the required libraries using pip:
-
-pip install qrcode[pil]
-
-▶️ How to Run
-
-Clone the repository:
-
-git clone https://github.com/your-username/QR-CODE-GENERATOR.git
-
-
-Move into the project folder:
-
+```bash
 cd QR-CODE-GENERATOR
+```
 
+### 3️⃣ Install dependencies
 
-Run the program:
+```bash
+npm install
+```
 
-python qr_code_generator.py
+### 4️⃣ Start the development server
 
+```bash
+npm run dev
+```
 
-Enter the text or URL when prompted
-✅ QR code image will be generated and saved in the project folder.
+The app will be available at:
 
-🧪 Sample Use Case
+```
+http://localhost:5173
+```
 
-Input:
+---
 
-Enter text or URL: https://github.com
+## 📸 Preview
 
+> A clean dashboard-style UI that allows users to enter text or a URL and instantly generate a QR code with smooth visual feedback.
 
-Output:
+---
 
-QR code generated successfully!
-Saved as qr_code.png
+## 🎯 Learning Outcomes
 
-📌 Applications
+* Improved understanding of **UI/UX design principles**
+* Hands-on experience with **React + Vite**
+* Implementing **animations using Framer Motion**
+* Converting a **CLI-based project into a UI application**
+* Writing cleaner, more maintainable frontend code
 
-Website sharing
+---
 
-Event check-ins
+## 🙏 Acknowledgement
 
-Digital payments
+I would like to express my sincere gratitude to my **HOD, Dr. Nirmaladevi Jaganthan**, for continuously motivating and encouraging us to move beyond basic programs and build projects that align with real-world application standards. Her guidance played a key role in pushing me to improve both my technical and design skills.
 
-Product information
+---
 
-Contact sharing
+## 🤝 Contributing
 
-🔮 Future Enhancements
+Contributions, issues, and feature requests are welcome!
+Feel free to fork this repository and submit a pull request.
 
-Add GUI using Tkinter
+---
 
-Custom color and background options
+## 📬 Contact
 
-QR code scanner feature
+If you have feedback or suggestions, feel free to reach out.
 
-Web-based version
+---
 
-👩‍💻 Author
-
-Srii
-2nd Year AIML Student
-Learning Python & building practical projects 🚀
-
-⭐ Support
-
-If you find this project helpful, please star ⭐ the repository and share it!
+⭐ If you found this project helpful or interesting, don’t forget to **star the repository**!
